@@ -1,6 +1,6 @@
 # ============================================================================
-#  MI TEAM SMS Bot - Ultimate Edition
-#  Powered by MI TEAM | Owner: SHAHID
+#  DRJ TEAM SMS Bot - Ultimate Edition
+#  Powered by DRJ TEAM | Owner: DRJ
 # ============================================================================
 BOT_WATERMARK = "DRJ TEAM SMS | Instant Virtual Number & OTP Bot | Owner: DRJ"
 BOT_OWNER_NAME = "Jisan"
@@ -44,7 +44,7 @@ from telegram.ext import (
 # ==================== CONFIG SECTION ====================
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "7476085174:AAEEwlmUvPz3i4Ne9ls2ky7uRQ8wRbleMr8")
-API_KEY = os.environ.get("API_KEY", "MIAHSMS_BCBC4F704326143849BBAC23")
+API_KEY = os.environ.get("API_KEY", "MIAHSMS_5301BEA183E166B7669E0850")
 BASE_URL = "https://miahsms.com/bot"
 
 # ==================== ADMINS / GROUP ID / TELEGRAM LINKS ====================
@@ -219,8 +219,8 @@ async def play_matrix_start_animation(update: Update):
         ),
         (
             "╔══════════════════════╗\n"
-            "║  ⚡ <b>MI TEAM SMS</b> ⚡    ║\n"
-            "║  👑 <b>OWNER: SHAHID</b>   ║\n"
+            "║  ⚡ <b>DRJ TEAM SMS</b> ⚡    ║\n"
+            "║  👑 <b>OWNER: DRJ</b>   ║\n"
             "╚══════════════════════╝\n"
             "<code>[██████████] 100% READY</code>"
         ),
